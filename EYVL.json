@@ -2520,7 +2520,7 @@
         {
           "text": "@LVP_AUTO",
           "ordinal": 1,
-          "weatherCondition": "rvr <= 600m OR ceiling <= 200m",
+          "weatherCondition": "rvr <= 600m OR ceiling <= 200ft",
           "enabled": true
         }
       ],
